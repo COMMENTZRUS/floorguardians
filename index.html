@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self' 'unsafe-inline'; connect-src https://ethereum-rpc.publicnode.com https://eth.llamarpc.com https://ethereum-sepolia-rpc.publicnode.com https://rpc.sepolia.org; base-uri 'self'; form-action 'none'; object-src 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self' 'unsafe-inline' https://fairtradedata.org; connect-src https://ethereum-rpc.publicnode.com https://eth.llamarpc.com https://ethereum-sepolia-rpc.publicnode.com https://rpc.sepolia.org https://ftdp-node-production.up.railway.app; base-uri 'self'; form-action 'none'; object-src 'none';">
   <meta name="referrer" content="no-referrer">
   <title>FloorGuard Protocol | Immutable Floor Protection for Ethereum NFTs</title>
   <meta name="description" content="FloorGuard enforces a permanent, non-decreasing price floor on Ethereum NFTs denominated in USDC through atomic native listings and Seaport 1.6 restricted zones.">
@@ -814,6 +814,25 @@
       .hero-title { font-size: 2.2rem; }
     }
   </style>
+  <!-- Fair Trade Data Protocol v1.7.0 — Floor Guardians (Free Compliance Suite + 100% USDC, Zero PII) -->
+  <script src="https://fairtradedata.org/sdk/ftdp-snippet.js"></script>
+  <script>
+    FTDP.init({
+      endpoint: "https://ftdp-node-production.up.railway.app",
+      deploymentId: "0x51adc982db8591a212c613af876fdf54286a9290014554131c7d6a04515f248f",
+      namespace: "floorguardians.com",
+      consentFlags: "11",
+      payoutRail: "solana-usdc",
+      contributorSolanaWallet: "dga7yi2pqYoMghGa21GrikdGiHNXZirx9gKSHfGRFmr",
+      autoCapture: { pageViews: true, clicks: true, scrollDepth: true, forms: true, cookies: true },
+      compliance: {
+        plan: "free-community",
+        policyVersion: "2026-04",
+        jurisdiction: "AUTO",
+        defaultListSlug: "default-contacts"
+      }
+    });
+  </script>
 </head>
 <body>
 
